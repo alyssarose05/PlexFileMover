@@ -25,7 +25,7 @@ Suggestions are made through **issues**. In your response, please explain what y
 ### Option 2: Report Bugs
 If something in the software isn't working as expected, we would like to know. Through an **issue**, please include the following details when creating a bug report:
 - **Environment:** The release version and OS you are using.
-- **Descrption:** A clear description of the problem, including expectations vs. reality and the exact steps one should take to trigger the bug.
+- **Description:** A clear description of the problem, including expectations vs. reality and the exact steps one should take to trigger the bug.
 - _**Optional:**_ Evidence demonstrating the bug, ex. a video of the software running.
 
 ### Option 3: Change the Code
