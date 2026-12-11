@@ -20,7 +20,7 @@ Luckily for us, PlexFileMover is *back!* And, it is easier than ever to use it. 
 
 ## Installation
 
-### <u>Java</u>
+### Java
 
 Java is the best option for **universal OS compatibility.** It is able to run on Windows, Mac, Linux, and Solaris. You will need Java installed first, but you can find and install the latest version for your device [here](https://www.java.com/en/download/manual.jsp).
 
@@ -28,11 +28,11 @@ After Java is successfully installed, you should be able to run `.jar` files on 
 
 ![running-jar.png](img/java.png)
 
-This project is open-source, so you may view the raw `.java` code anytime in the **src** folder of this repository and know exactly what it does.
+This project is open-source, so you may view [the raw `.java` code](https://github.com/alyssarose05/PlexFileMover/blob/main/src/java/PlexFileMover.java) anytime to know exactly what it does.
 
-### <u>Shell Script</u>
+### Shell Script
 
-**Shell scripting is native to Linux-run operating systems.** Since Mac is built on Unix technology, shell scripts will run on it with no required downloads. If you have Windows, you must have a separate Linux build, or simply the latest version of <u>Git</u>, which you can get [here](https://git-scm.com/install/windows).
+**Shell scripting is native to Linux-run operating systems.** Since Mac is built on Unix technology, shell scripts will run on it with no required downloads. If you have Windows, you must have a separate Linux build, or simply the latest version of Git, which you can get [here](https://git-scm.com/install/windows).
 
 The process may differ depending on your OS. I'm able to click on the file and run it in Windows, but it's also common to run shell scripts in the terminal. After putting the script in your server's directory, open the terminal in the same place:
 
@@ -44,9 +44,9 @@ chmod +x PlexFileMover.sh
 ./PlexFileMover.sh
 ```
 
-And of course, you can view the code by editing the script or through the **software** folder on this repository.
+And of course, you can view the code by editing the script on your device, or through [the .sh code](https://github.com/alyssarose05/PlexFileMover/blob/main/src/shell/PlexFileMover.sh) in this repository.
 
-### <u>Batch File</u>
+### Batch File
 
 **Batch files are native to Windows**, and they cannot be run on other operating systems. If you have Windows but no Java on your computer, the Batch file version is sufficient. No downloads are required to run `.bat` files on your computer, though it is not nearly as popular due to its old age and lack of trust overall.
 
@@ -54,7 +54,7 @@ The process remains the same: drag the file into your server's directory and cli
 
 ![batch.png](img/batch.png)
 
-If in doubt, you may **right click and edit** the file to see the code, so you can know exactly what it does. Alternatively, you may easily view it in the **software** folder of this repository.
+If in doubt, you may **right click and edit** the file to see the code, so you can know exactly what it does. Alternatively, you may easily view [the .bat code](https://github.com/alyssarose05/PlexFileMover/blob/main/src/batch/PlexFileMover.bat) in this repository without ever downloading it.
 
 ---
 
