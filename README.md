@@ -1,6 +1,6 @@
 # PlexFileMover
 
-**This project is currently under development, and it will soon be open to other collaborators. Please stay tuned!**
+**This project is always in the works and open to contributors. Please view the contributor guidelines in the attached [CONTRIBUTING.md file.](https://github.com/alyssarose05/PlexFileMover/blob/main/CONTRIBUTING.md)**
 
 ---
 
